@@ -2,13 +2,7 @@
 
 <div style="background: #000000; padding: 1.5rem; border: 0.5px solid #6b7280; margin: 1rem 0;">
 
-<svg width="60" height="60" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 0.8rem;">
-  <rect width="500" height="500" fill="transparent" />
-  <path d="M120 150 L380 350" stroke="white" stroke-width="70" stroke-linecap="round" />
-  <path d="M120 250 L380 450" stroke="white" stroke-width="70" stroke-linecap="round" opacity="0.7" />
-  <path d="M120 50 L380 250" stroke="white" stroke-width="70" stroke-linecap="round" opacity="0.5" />
-</svg>
-
+<img src="./better-mail.png" alt="Better Mail banner" width="80" height="80" />
 <p style="color: white; margin: 0; font-size: 1rem; font-weight: 400;">The most comprehensive email sending library for TypeScript.</p>
 
 </div>
@@ -44,4 +38,3 @@ Better Mail is a world class Node.js email sending library designed for modern T
 
 Email sending in the TypeScript ecosystem is a half solved problem. Other open source libraries often require a lot of additional code for anything beyond basic email sending, lack proper TypeScript support, or force you into vendor lock in with a single provider. Rather than just pushing third-party services as the solution, we believe we can do better as a community hence, Better Mail.
 
----
