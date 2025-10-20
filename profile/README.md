@@ -1,11 +1,6 @@
 <div align="center">
 
-<div style="background: #000000; padding: 1.5rem; border: 0.5px solid #6b7280; margin: 1rem 0;">
-
 <img src="./better-mail.png" alt="Better Mail banner" width="80" height="80" />
-<p style="color: white; margin: 0; font-size: 1rem; font-weight: 400;">The most comprehensive email sending library for TypeScript.</p>
-
-</div>
 
 [Learn more »](https://better-mail.dev)
 
